@@ -1,1 +1,1 @@
-Text und Videos
+Text und Video
