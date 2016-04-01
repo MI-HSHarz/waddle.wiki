@@ -13,8 +13,8 @@ splash: impressum, oder danach, hamburger- und brotkrumenmenü
     
 medienabhängige standards:
 
-    text: lesbarkeit gewährleisten (Schriftart: Myriad Pro, Google Fonts, serifenlos, Silbentrennung--> Zeilen bis 8  
-         Wörter pro Zeile und Umbruch flattersatz, Textlinks auf der Seite zu: andere Seite/dieser Seite Videoframe/dieser Seite Popup, nice to have: tooltip)
+text: lesbarkeit gewährleisten (Schriftart: Myriad Pro, Google Fonts, serifenlos, Silbentrennung--> Zeilen bis 8  
+       Wörter pro Zeile und Umbruch flattersatz, Textlinks auf der Seite zu: andere Seite/dieser Seite Videoframe/dieser Seite Popup, nice to have: tooltip)
     bild: lightbox, bildunterschrift bei lightbox, evtl. slider
     audio: button für abspielen/anhalten, aus text oder bild heraus zu bestimmter stelle im audio springen)
     video: fullscreen, standard videomenü (start/pause/lautstärke/timeline mit timecode für scrubbing/framejump aus text oder bild heraus, vorschaubild aus dem Video konfigurierbar)
