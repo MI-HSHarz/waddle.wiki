@@ -1,6 +1,6 @@
 # Beispiel für das interaktive Entdecken von Inhalt im Web
 
-![http://sonsofgallipoli.com/#!/](sons of Gallipoli)
+- [http://sonsofgallipoli.com/#!/](sons of Gallipoli)
 
 
 
