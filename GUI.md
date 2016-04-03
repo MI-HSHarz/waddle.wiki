@@ -1,3 +1,9 @@
+# Beispiel für das interaktive Entdecken von Inhalt im Web
+
+![http://sonsofgallipoli.com/#!/](sons of Gallipoli)
+
+
+
 # Beispiele für Menüs
 
 - [http://blog.themearmada.com/demos/off-canvas-menu/#](http://blog.themearmada.com/demos/off-canvas-menu/#)
